@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#04050a">
+    <meta name="description" content="A gallery of our favorite couple pictures and memories.">
+
+    <title>Our Gallery | Our Love Story</title>
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages/gallery.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="gallery-page">
+
+<div class="page-wrapper">
+
+    <div class="page-background"></div>
+    <div class="ambient-effects" aria-hidden="true"></div>
+
+    <div class="love-decorations" aria-hidden="true">
+        <img class="decoration decoration-hearts"
+             src="assets/images/decorations/transparent/floating-hearts.png" alt="">
+        <img class="decoration decoration-sparkles"
+             src="assets/images/decorations/transparent/sparkles.png" alt="">
+    </div>
+
+    <div class="stars" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="home.html" class="logo">
+                <span class="logo-icon">♥</span>
+                Our <span>Love Story</span>
+            </a>
+
+            <div class="header-actions">
+                <button class="music-control" id="musicToggle"
+                        type="button" aria-label="Toggle music">
+                    ♫ <span id="musicTitle">Play Music</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle"
+                        type="button" aria-label="Toggle navigation"
+                        aria-expanded="false">☰</button>
+            </div>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="dreams.html">Dreams</a>
+                <a href="story.html">Our Story</a>
+                <a href="poems.html">Love Letters</a>
+                <a href="proposal.html">Proposal</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="gallery-hero">
+            <div class="container reveal">
+
+                <span class="section-eyebrow">
+                    Little moments, endless feelings
+                </span>
+
+                <h1>Our <span class="gradient-text">Love Gallery</span></h1>
+
+                <p>
+                    Every picture tells a story. Every smile holds a feeling.
+                    Here is a little collection of our beautiful world.
+                </p>
+
+                <div class="heart-divider">♥</div>
+
+            </div>
+        </section>
+
+        <section class="gallery-section">
+
+            <div class="container">
+
+                <div class="gallery-filters" id="galleryFilters"
+                     aria-label="Filter gallery">
+
+                    <button class="gallery-filter active" type="button"
+                            data-filter="all" aria-pressed="true">All</button>
+
+                    <button class="gallery-filter" type="button"
+                            data-filter="portraits" aria-pressed="false">Portraits</button>
+
+                    <button class="gallery-filter" type="button"
+                            data-filter="love" aria-pressed="false">Love</button>
+
+                    <button class="gallery-filter" type="button"
+                            data-filter="dreams" aria-pressed="false">Dreams</button>
+
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+
+                    <figure class="gallery-item reveal"
+                            data-category="portraits" data-lightbox
+                            data-caption="My favorite person.">
+                        <img src="assets/images/gallery/memory-01.jpg.png"
+                             alt="Romantic couple portrait" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>My Favorite Person</h3>
+                            <p>Every picture of you becomes my favorite.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="love" data-lightbox
+                            data-caption="Distance cannot change what my heart feels.">
+                        <img src="assets/images/gallery/memory-02.jpg.png"
+                             alt="Romantic couple together" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>Our Beautiful Bond</h3>
+                            <p>Distance cannot change what my heart feels.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="portraits" data-lightbox
+                            data-caption="Your smile is my favorite notification.">
+                        <img src="assets/images/gallery/memory-03.jpg.png"
+                             alt="Happy couple smiling" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>A Thousand Smiles</h3>
+                            <p>Your smile is my favorite notification.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="dreams" data-lightbox
+                            data-caption="Different places, one beautiful sky.">
+                        <img src="assets/images/gallery/memory-04.jpg.png"
+                             alt="Couple beneath the night sky" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>Under the Same Sky</h3>
+                            <p>Different places, one beautiful sky.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="love" data-lightbox
+                            data-caption="I want every tomorrow to have you in it.">
+                        <img src="assets/images/gallery/memory-05.jpg.png"
+                             alt="Couple sharing a romantic moment" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>Forever Starts Here</h3>
+                            <p>I want every tomorrow to have you in it.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="dreams" data-lightbox
+                            data-caption="My heart found you in this huge universe.">
+                        <img src="assets/images/gallery/memory-06.jpg.png"
+                             alt="Dreamy romantic couple scene" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>Our Little Universe</h3>
+                            <p>My heart found you in this huge universe.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="love" data-lightbox
+                            data-caption="Miles apart, never far from my heart.">
+                        <img src="assets/images/gallery/memory-07.jpg.png"
+                             alt="Long-distance couple connection" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>A Love Beyond Distance</h3>
+                            <p>Miles apart, never far from my heart.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item reveal"
+                            data-category="portraits" data-lightbox
+                            data-caption="I would still choose you.">
+                        <img src="assets/images/gallery/memory-08.jpg.png"
+                             alt="Romantic couple portrait" loading="lazy">
+                        <figcaption class="gallery-item-content">
+                            <h3>My Forever Person</h3>
+                            <p>I would still choose you.</p>
+                        </figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="lightbox" id="lightbox"
+                 role="dialog" aria-modal="true"
+                 aria-label="Gallery image viewer" aria-hidden="true">
+
+            <div class="lightbox-content">
+
+                <button class="lightbox-close" id="lightboxClose"
+                        type="button" aria-label="Close image viewer">×</button>
+
+                <button class="lightbox-prev" id="lightboxPrev"
+                        type="button" aria-label="Previous image">‹</button>
+
+                <img class="lightbox-image" id="lightboxImage" alt="">
+
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+
+                <button class="lightbox-next" id="lightboxNext"
+                        type="button" aria-label="Next image">›</button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-text">
+                A thousand pictures, one favorite person. <span>♥</span>
+            </p>
+        </div>
+    </footer>
+
+    <button id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <audio id="backgroundMusic" preload="metadata"></audio>
+
+</div>
+
+<script src="js/auth.js" defer></script>
+<script src="js/utilities.js" defer></script>
+<script src="data/songs.js" defer></script>
+<script src="js/effects.js" defer></script>
+<script src="data/gallery.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/music-player.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/gallery.js" defer></script>
+<script src="js/page-navigation.js" defer></script>
+
+</body>
+</html>

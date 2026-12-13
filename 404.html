@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#04050a">
+    <meta name="description" content="This page could not be found.">
+
+    <title>Page Not Found | Our Love Story</title>
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 25px;
+            text-align: center;
+
+            background:
+                radial-gradient(
+                    circle at 50% 40%,
+                    rgba(255, 77, 109, 0.12),
+                    transparent 45%
+                ),
+                var(--bg-primary);
+        }
+
+        .error-content {
+            width: min(600px, 100%);
+        }
+
+        .error-number {
+            color: transparent;
+            background: var(--gradient-primary);
+            background-clip: text;
+            -webkit-background-clip: text;
+            font-family: var(--font-heading);
+            font-size: clamp(7rem, 22vw, 12rem);
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .error-heart {
+            margin: 15px 0;
+            color: var(--rose-light);
+            font-size: 3rem;
+        }
+
+        .error-content h1 {
+            margin-bottom: 15px;
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 5vw, 2.7rem);
+        }
+
+        .error-content p {
+            margin-bottom: 30px;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="error-page">
+
+    <div class="stars" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <section class="error-content reveal">
+
+        <div class="error-number">404</div>
+
+        <div class="error-heart">♥</div>
+
+        <h1>Oops! This Page Got Lost</h1>
+
+        <p>
+            Looks like this little corner of our universe doesn't exist.
+            Let's take you back somewhere beautiful.
+        </p>
+
+        <a href="home.html" class="btn btn-primary">
+            Return to Our World ♥
+        </a>
+
+        <p style="margin-top: 30px; font-size: 0.85rem;">
+            Made with love, just for you.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="js/utilities.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/effects.js" defer></script>
+
+</body>
+</html>

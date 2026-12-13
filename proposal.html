@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#04050a">
+    <meta name="description" content="A special message for someone who means the world to me.">
+
+    <title>A Special Question | Our Love Story</title>
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages/proposal.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="proposal-page">
+
+<div class="page-wrapper">
+
+    <div class="page-background"></div>
+    <div class="ambient-effects" aria-hidden="true"></div>
+
+    <div class="love-decorations" aria-hidden="true">
+        <img class="decoration decoration-rose"
+             src="assets/images/decorations/transparent/rose-decoration.png.png" alt="">
+        <img class="decoration decoration-petals"
+             src="assets/images/decorations/transparent/rose-petals.png" alt="">
+        <img class="decoration decoration-heart-glow"
+             src="assets/images/decorations/transparent/heart-glow.png" alt="">
+    </div>
+
+    <div class="stars" aria-hidden="true"></div>
+    <div class="floating-hearts" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="home.html" class="logo">
+                <span class="logo-icon">♥</span>
+                Our <span>Love Story</span>
+            </a>
+
+            <div class="header-actions">
+                <button class="music-control" id="musicToggle" hidden
+                        type="button" aria-label="Toggle music">
+                    ♫ <span id="musicTitle">Play Music</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle"
+                        type="button" aria-label="Toggle navigation"
+                        aria-expanded="false">☰</button>
+            </div>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <a href="home.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="dreams.html">Dreams</a>
+                <a href="story.html">Our Story</a>
+                <a href="poems.html">Love Letters</a>
+                <a href="proposal.html" class="active">Proposal</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="proposal-hero">
+            <img class="hero-photo" src="assets/images/proposal/proposal-hero.jpg.png"
+                 alt="A couple holding hands under the stars">
+
+            <div class="proposal-content reveal">
+
+                <p class="proposal-label">
+                    A message from my heart
+                </p>
+
+                <h1 class="proposal-title">
+                    There Is Something
+                    <span>I've Been Wanting to Tell You</span>
+                </h1>
+
+                <p class="proposal-description">
+                    You have become such a special part of my life.
+                    I have a little something prepared for you.
+                    Take a deep breath and open your heart.
+                </p>
+
+                <button class="proposal-start-btn"
+                        id="startProposal" type="button">
+                    Open My Heart ♥
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="proposal-message-section" id="proposalMessage">
+
+            <div class="proposal-message">
+
+                <span class="section-eyebrow">
+                    For you, Ahana
+                </span>
+
+                <h2>My Dearest Ahana...</h2>
+
+                <p>
+                    I never imagined that someone could become such an important
+                    part of my everyday life, even from miles away.
+                </p>
+
+                <p>
+                    You have given me reasons to smile, moments to look forward to
+                    and dreams that I hope we will experience together one day.
+                </p>
+
+                <p>
+                    I know we still have many moments waiting for us.
+                    Our first meeting, our first hug, our first walk together
+                    and all the ordinary days that I hope will become extraordinary.
+                </p>
+
+                <p>
+                    I don't know exactly what the future holds,
+                    but I know I would love to keep writing our story with you.
+                </p>
+
+                <div class="proposal-heart">♥</div>
+
+                <p>
+                    There is just one more question I want to ask you...
+                </p>
+
+                <a href="marry.html" class="btn btn-primary">
+                    Continue to Your Surprise ♥
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="container" style="padding-bottom: 80px;">
+
+            <div class="proposal-image reveal">
+                <img
+                    src="assets/images/proposal/proposal-rose.jpg.png"
+                    alt="A romantic rose for a special person"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="proposal-moments">
+
+                <figure class="proposal-moment reveal">
+                    <img
+                        src="assets/images/proposal/proposal-moment.jpg.png"
+                        alt="An imagined romantic proposal moment"
+                        loading="lazy"
+                    >
+                    <figcaption>The moment I hope becomes ours.</figcaption>
+                </figure>
+
+                <figure class="proposal-moment reveal">
+                    <img
+                        src="assets/images/proposal/proposal-hands.jpg.png"
+                        alt="Two hands held together"
+                        loading="lazy"
+                    >
+                    <figcaption>Hand in hand, through every chapter.</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="footer-text">
+                The best chapters are still ahead. <span>♥</span>
+            </p>
+        </div>
+    </footer>
+
+    <button id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <audio id="backgroundMusic" preload="metadata"></audio>
+
+    <audio id="heartbeatSound" preload="none"></audio>
+
+</div>
+
+<script src="js/auth.js" defer></script>
+<script src="js/utilities.js" defer></script>
+<script src="data/songs.js" defer></script>
+<script src="js/effects.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/music-player.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/proposal.js" defer></script>
+<script src="js/page-navigation.js" defer></script>
+
+</body>
+</html>

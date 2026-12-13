@@ -1,0 +1,171 @@
+
+/* ========================================
+   PROPOSAL HERO
+======================================== */
+
+.proposal-hero {
+  position: relative;
+  display: grid;
+  min-height: 85vh;
+  padding: 90px 20px;
+  place-items: center;
+  overflow: hidden;
+  text-align: center;
+  isolation: isolate;
+}
+
+
+.proposal-content {
+  width: min(850px, 100%);
+}
+
+.proposal-label {
+  margin-bottom: 25px;
+  color: var(--rose-light);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.proposal-title {
+  margin-bottom: 25px;
+  color: white;
+  font-family: var(--font-heading);
+  font-size: clamp(2.7rem, 7vw, 5rem);
+  line-height: 1.2;
+}
+
+.proposal-title span {
+  display: block;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: clamp(4rem, 9vw, 7rem);
+  font-weight: 400;
+}
+
+.proposal-description {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  color: #e4dce7;
+  font-size: var(--fs-lg);
+}
+
+/* ========================================
+   PROPOSAL BUTTON
+======================================== */
+
+.proposal-start-btn {
+  min-width: 200px;
+  padding: 16px 30px;
+  color: white;
+  background: var(--gradient-primary);
+  border: 0;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-rose);
+  font-weight: 700;
+  transition: var(--transition-normal);
+}
+
+.proposal-start-btn:hover {
+  box-shadow: var(--shadow-rose-strong);
+  transform: translateY(-5px) scale(1.03);
+}
+
+/* ========================================
+   PROPOSAL MESSAGE
+======================================== */
+
+.proposal-message-section {
+  width: min(850px, 92%);
+  margin: 0 auto;
+  padding: 90px 0;
+  text-align: center;
+}
+
+.proposal-message {
+  padding: 55px 40px;
+  background: linear-gradient(rgba(24, 6, 14, 0.86), rgba(10, 5, 13, 0.92)), url("../../assets/images/decorations/backgrounds/rose-background.jpg.png") center / cover;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-rose);
+  opacity: 0;
+  transform: translateY(25px);
+  transition: all 0.8s ease;
+}
+
+.proposal-started .proposal-message,
+.proposal-message.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.proposal-message h2 {
+  margin-bottom: 22px;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.proposal-message p {
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+  font-size: var(--fs-lg);
+  line-height: 1.9;
+}
+
+.proposal-heart {
+  display: inline-block;
+  margin: 20px 0;
+  color: var(--rose);
+  font-size: 4rem;
+  animation: heartbeat 1.8s ease-in-out infinite;
+}
+
+/* ========================================
+   PROPOSAL IMAGE
+======================================== */
+
+.proposal-image {
+  width: min(600px, 100%);
+  margin: 40px auto;
+  overflow: hidden;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-rose);
+}
+
+.proposal-image img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.proposal-moments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.proposal-moment {
+  overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.proposal-moment img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.proposal-moment figcaption {
+  padding: 16px;
+  color: var(--rose-soft);
+  font-family: var(--font-heading);
+  text-align: center;
+}

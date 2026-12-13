@@ -1,0 +1,234 @@
+
+/* ========================================
+   HOME HERO
+======================================== */
+
+.home-hero {
+  position: relative;
+  display: flex;
+  min-height: calc(100vh - var(--header-height));
+  align-items: center;
+  justify-content: center;
+  padding: 90px 0;
+  overflow: hidden;
+  text-align: center;
+  isolation: isolate;
+}
+
+
+.hero-content {
+  width: min(900px, 92%);
+  margin: auto;
+}
+
+.hero-label {
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 9px 20px;
+  color: var(--rose-soft);
+  background: rgba(255, 77, 109, 0.12);
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-sm);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  color: white;
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.hero-title span {
+  display: block;
+  margin-top: 12px;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  font-weight: 400;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 28px auto 35px;
+  color: #e1d9e4;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  color: var(--rose-soft);
+  font-size: var(--fs-sm);
+  transform: translateX(-50%);
+}
+
+/* ========================================
+   WELCOME SECTION
+======================================== */
+
+.welcome-section {
+  position: relative;
+  padding: 110px 0;
+  background: linear-gradient(rgba(4, 5, 10, 0.82), rgba(4, 5, 10, 0.88)), url("../../assets/images/decorations/backgrounds/pink-bokeh.jpg.png") center / cover;
+}
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.welcome-image {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-rose);
+}
+
+.welcome-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.welcome-content h2 {
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.25;
+}
+
+.welcome-content p {
+  margin-bottom: 18px;
+  color: var(--text-secondary);
+}
+
+/* ========================================
+   FEATURE CARDS
+======================================== */
+
+.features-section {
+  padding: 100px 0;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(167, 139, 250, 0.035),
+    transparent
+  );
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  position: relative;
+  min-height: 260px;
+  padding: 30px;
+  overflow: hidden;
+}
+
+.feature-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  place-items: center;
+  color: white;
+  background: var(--gradient-primary);
+  border-radius: 18px;
+  font-size: 1.5rem;
+  box-shadow: var(--shadow-rose);
+}
+
+.feature-card h3 {
+  margin-bottom: 12px;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+}
+
+.feature-card p {
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.feature-link {
+  color: var(--rose-light);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.feature-link:hover {
+  color: white;
+}
+
+/* ========================================
+   LOVE QUOTE
+======================================== */
+
+.home-quote {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.home-quote blockquote {
+  max-width: 850px;
+  margin: auto;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.home-quote cite {
+  display: block;
+  margin-top: 25px;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: 2rem;
+}
+
+/* ========================================
+   HOME CTA
+======================================== */
+
+.home-cta {
+  margin: 0 auto 100px;
+  padding: 65px 35px;
+  background: linear-gradient(rgba(14, 5, 14, 0.84), rgba(14, 5, 14, 0.88)), url("../../assets/images/home/love-background.jpg.png") center / cover;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-xl);
+  text-align: center;
+}
+
+.home-cta h2 {
+  margin-bottom: 15px;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.home-cta p {
+  margin-bottom: 25px;
+  color: var(--text-secondary);
+}

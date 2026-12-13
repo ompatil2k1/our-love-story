@@ -1,0 +1,233 @@
+
+/* ========================================
+   MARRY PAGE
+======================================== */
+
+.marry-page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.marry-hero {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  padding: 80px 20px;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+
+.marry-content {
+  width: min(850px, 100%);
+  padding: clamp(24px, 5vw, 56px);
+  text-align: center;
+  background: rgba(4, 5, 10, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-xl);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.marry-content h1 {
+  margin-bottom: 20px;
+  color: white;
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 1.2;
+}
+
+.marry-content h1 span {
+  display: block;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: clamp(4rem, 10vw, 7rem);
+  font-weight: 400;
+}
+
+.marry-content > p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #e7dfe9;
+  font-size: var(--fs-lg);
+  line-height: 1.9;
+}
+
+.marry-content > p + p {
+  margin-top: -8px;
+}
+
+.marry-heart {
+  display: inline-block;
+  margin: 15px 0 25px;
+  color: var(--rose);
+  font-size: 4.5rem;
+  animation: heartbeat 1.8s infinite;
+}
+
+/* ========================================
+   PROPOSAL ACTIONS
+======================================== */
+
+.marry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.marry-actions button {
+  min-width: 155px;
+  min-height: 55px;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  transition: var(--transition-normal);
+}
+
+#yesButton {
+  color: white;
+  background: var(--gradient-primary);
+  box-shadow: var(--shadow-rose);
+}
+
+#yesButton:hover {
+  box-shadow: var(--shadow-rose-strong);
+  transform: translateY(-5px) scale(1.05);
+}
+
+#noButton {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-color);
+}
+
+#noButton:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.marry-message {
+  min-height: 35px;
+  margin-top: 25px;
+  color: var(--rose-soft);
+  font-size: var(--fs-lg);
+}
+
+/* ========================================
+   CELEBRATION
+======================================== */
+
+.celebration-section {
+  display: none;
+  width: min(850px, 92%);
+  margin: 0 auto;
+  padding: 70px 35px;
+  text-align: center;
+}
+
+.celebration-section[hidden] {
+  display: none;
+}
+
+.celebration-section.celebration-active,
+.celebration-section.active,
+.celebration-section.show {
+  display: block;
+  animation: pageFadeIn 1s ease both;
+}
+
+.celebration-section h2 {
+  margin-bottom: 20px;
+  color: var(--rose-light);
+  font-family: var(--font-script);
+  font-size: clamp(3rem, 8vw, 5.5rem);
+}
+
+.celebration-section p {
+  margin-bottom: 15px;
+  color: var(--text-secondary);
+  font-size: var(--fs-lg);
+}
+
+.celebration-image {
+  width: min(600px, 100%);
+  margin: 35px auto;
+  overflow: hidden;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-rose);
+}
+
+.celebration-image img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+}
+
+.marriage-memories {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: min(700px, 100%);
+  margin: 28px auto 35px;
+}
+
+.marriage-memories img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid var(--border-rose);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 600px) {
+  .marry-content {
+    padding: 28px 18px;
+    border-radius: var(--radius-lg);
+  }
+
+  .marry-content h1 {
+    font-size: clamp(2.25rem, 12vw, 3.4rem);
+  }
+
+  .marry-content h1 span {
+    font-size: clamp(3rem, 16vw, 4.5rem);
+  }
+
+  .marry-heart {
+    margin: 8px 0 18px;
+    font-size: 3.5rem;
+  }
+
+  .celebration-image {
+    margin: 26px auto;
+  }
+}
+
+/* ========================================
+   CONFETTI CANVAS
+======================================== */
+
+#confettiCanvas {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* ========================================
+   RESPECTFUL INTERACTION
+======================================== */
+
+.marry-actions button:focus-visible {
+  outline: 3px solid var(--rose-soft);
+  outline-offset: 5px;
+}
