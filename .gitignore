@@ -1,3 +1,5 @@
+# Private password configuration
+js/password.js
 # Operating system
 .DS_Store
 Thumbs.db
