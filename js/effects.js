@@ -138,6 +138,8 @@
 
     // A single effect channel lets the newest interaction replace the previous cue.
     const generalChannel = new Audio();
+    const amplifiedChannels = new WeakMap();
+    let audioContext;
     let channel;
     let timer;
     let sequence = 0;
@@ -156,7 +158,26 @@
         channel = document.getElementById(id + "Sound") || generalChannel;
         if (channel.getAttribute("src") !== cue.file) channel.src = cue.file;
         channel.currentTime = 0;
-        channel.volume = cue.volume;
+        if (cue.volume > 1 && window.AudioContext) {
+            try {
+                audioContext ||= new AudioContext();
+                let gain = amplifiedChannels.get(channel);
+                if (!gain) {
+                    const source = audioContext.createMediaElementSource(channel);
+                    gain = audioContext.createGain();
+                    source.connect(gain);
+                    gain.connect(audioContext.destination);
+                    amplifiedChannels.set(channel, gain);
+                }
+                gain.gain.value = cue.volume;
+                channel.volume = 1;
+                audioContext.resume();
+            } catch (error) {
+                channel.volume = 1;
+            }
+        } else {
+            channel.volume = cue.volume;
+        }
         channel.loop = false;
         try {
             await channel.play();

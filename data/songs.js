@@ -14,7 +14,7 @@ window.LoveData.songs = [
     { id: "kadhi-tu", mood: "Sweet", title: "Kadhi Tu", file: "assets/songs/kadhi-tu.mp3", start: 5 },
     { id: "saibo", mood: "Sweet", title: "Saibo", artist: "Shreya Ghoshal & Tochi Raina", file: "assets/songs/saibo.mp3" },
     { id: "iktara", mood: "Dreamy", title: "Iktara", artist: "Kavita Seth", file: "assets/songs/iktara.mp3" },
-    { id: "mitwaa", title: "Mitwaa", file: "assets/songs/mitwaa.mp3" },
+    { id: "mitwaa", title: "Mitwaa", file: "assets/songs/mitwaa.mp3", start: 10 },
     { id: "beautiful-in-white", mood: "Wedding", title: "Beautiful in White", artist: "Shane Filan - Piano Cover", file: "assets/songs/beautiful-in-white.mp3" }
 ];
 
@@ -24,7 +24,7 @@ window.LoveData.sounds = [
     { id: "click", file: "assets/sounds/page-transition.mp3", volume: 0.15, seconds: 0.25 },
     { id: "page-transition", file: "assets/sounds/page-transition.mp3", volume: 0.15, seconds: 0.4 },
     { id: "success", file: "assets/sounds/sparkle.mp3", volume: 0.25, seconds: 0.7 },
-    { id: "heartbeat", file: "assets/sounds/heartbeat.mp3", volume: 0.35, seconds: 3 },
+    { id: "heartbeat", file: "assets/sounds/heartbeat.mp3", volume: 1, seconds: 3 },
     { id: "celebration", file: "assets/sounds/celebration.mp3", volume: 0.40 },
     { id: "sparkle", file: "assets/sounds/sparkle.mp3", volume: 0.15, seconds: 0.8 }
 ];

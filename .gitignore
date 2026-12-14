@@ -1,26 +1,10 @@
-# Private password configuration
 js/password.js
-# Operating system
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Editors
-.vscode/
-.idea/
-
-# Temporary files
-*.log
-*.tmp
-
-# Environment and secrets
 .env
 .env.*
-!.env.example
-
-# Dependencies, if added later
+.vscode/
+.idea/
 node_modules/
-
-# Build output, if added later
-dist/
-build/
+*.log
+.DS_Store
+Thumbs.db
+.txt
